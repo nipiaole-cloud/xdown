@@ -2,12 +2,15 @@
 
 在 X (`x.com` / `twitter.com`) 视频右下角自动添加「下载」按钮，点击后可选择清晰度并直接下载 MP4 视频。
 
-## 安装方法（Chrome / Edge）
+## 下载安装
 
-1. 打开浏览器扩展管理页：
-   - Chrome 输入 `chrome://extensions`
-   - Edge 输入 `edge://extensions`
-2. 开启右上角的 **「开发者模式」**。
-3. 点击 **「加载已解压的扩展程序」**，选择本目录（`xdown` 文件夹）。
+- [⬇️ 直接下载 xdown-v1.0.0.zip](https://github.com/nipiaole-cloud/xdown/releases/latest/download/xdown-v1.0.0.zip)
+- [查看发布页 (Releases)](https://github.com/nipiaole-cloud/xdown/releases)
+- [下载源码包 (main.zip)](https://github.com/nipiaole-cloud/xdown/archive/refs/heads/main.zip)
 
-> **提示**：安装或更新插件后，请刷新已打开的 X 标签页即可看到视频右下角的下载按钮。
+### Chrome / Edge 安装步骤
+
+1. 下载并解压 `xdown-v1.0.0.zip`。
+2. 打开 `chrome://extensions`（Edge 打开 `edge://extensions`），开启右上角 **「开发者模式」**。
+3. 点击 **「加载已解压的扩展程序」**，选择解压后包含 `manifest.json` 的文件夹（注意不要点进 `icons` 子文件夹）。
+4. 刷新已打开的 X (`x.com`) 页面即可使用。
